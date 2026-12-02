@@ -1,0 +1,36 @@
+{
+  "rows": 14,
+  "uk": {
+    "code": "K02000001",
+    "area": "United Kingdom",
+    "sample_households": "13660",
+    "food_gbp": "69.2",
+    "housing_fuel_power_gbp": "112.5",
+    "transport_gbp": "88.0",
+    "total_gbp": "622.6",
+    "selected_share_pct": "43.32",
+    "impact_uniform_10pct_gbp": "26.97"
+  },
+  "highest_observed_spend": {
+    "code": "E12000008",
+    "area": "South East",
+    "sample_households": "1490",
+    "food_gbp": "74.4",
+    "housing_fuel_power_gbp": "122.4",
+    "transport_gbp": "110.3",
+    "total_gbp": "724.2",
+    "selected_share_pct": "42.41",
+    "impact_uniform_10pct_gbp": "30.71"
+  },
+  "lowest_observed_spend": {
+    "code": "E12000001",
+    "area": "North East",
+    "sample_households": "690",
+    "food_gbp": "60.5",
+    "housing_fuel_power_gbp": "82.1",
+    "transport_gbp": "69.0",
+    "total_gbp": "505.5",
+    "selected_share_pct": "41.86",
+    "impact_uniform_10pct_gbp": "21.16"
+  }
+}
